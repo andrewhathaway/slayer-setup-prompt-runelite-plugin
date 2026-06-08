@@ -1,0 +1,18 @@
+.gradle/
+build/
+out/
+*.iml
+.idea/
+
+# OS/editor noise
+.DS_Store
+*.swp
+*.swo
+
+# Logs and local runtime output
+*.log
+logs/
+
+# RuneLite local side-loaded artifacts
+sideloaded-plugins/
+*.jar
