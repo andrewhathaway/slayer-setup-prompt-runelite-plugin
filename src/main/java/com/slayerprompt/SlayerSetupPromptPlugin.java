@@ -10,7 +10,7 @@ import javax.swing.SwingUtilities;
 import net.runelite.api.ChatMessageType;
 import net.runelite.api.events.ChatMessage;
 import net.runelite.api.events.WidgetLoaded;
-import net.runelite.api.widgets.WidgetID;
+import net.runelite.api.gameval.InterfaceID;
 import net.runelite.client.callback.ClientThread;
 import net.runelite.client.config.ConfigManager;
 import net.runelite.client.eventbus.Subscribe;
@@ -123,7 +123,7 @@ public class SlayerSetupPromptPlugin extends Plugin
     @Subscribe
     public void onWidgetLoaded(WidgetLoaded widgetLoaded)
     {
-        if (widgetLoaded.getGroupId() == WidgetID.BANK_GROUP_ID)
+        if (widgetLoaded.getGroupId() == InterfaceID.BANKMAIN)
         {
             refreshPrompt();
         }
